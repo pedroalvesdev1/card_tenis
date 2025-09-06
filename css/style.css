@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    /* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+    html,
+    body,
+    div,
+    span,
+    applet,
+    object,
+    iframe,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    blockquote,
+    pre,
+    a,
+    abbr,
+    acronym,
+    address,
+    big,
+    cite,
+    code,
+    del,
+    dfn,
+    em,
+    img,
+    ins,
+    kbd,
+    q,
+    s,
+    samp,
+    small,
+    strike,
+    strong,
+    sub,
+    sup,
+    tt,
+    var,
+    b,
+    u,
+    i,
+    center,
+    dl,
+    dt,
+    dd,
+    ol,
+    ul,
+    li,
+    fieldset,
+    form,
+    label,
+    legend,
+    table,
+    caption,
+    tbody,
+    tfoot,
+    thead,
+    tr,
+    th,
+    td,
+    article,
+    aside,
+    canvas,
+    details,
+    embed,
+    figure,
+    figcaption,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    output,
+    ruby,
+    section,
+    summary,
+    time,
+    mark,
+    audio,
+    video {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        font-size: 100%;
+        font: inherit;
+        vertical-align: baseline;
+    }
+
+    /* HTML5 display-role reset for older browsers */
+    article,
+    aside,
+    details,
+    figcaption,
+    figure,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    section {
+        display: block;
+    }
+
+    body {
+        line-height: 1;
+    }
+
+    ol,
+    ul {
+        list-style: none;
+    }
+
+    blockquote,
+    q {
+        quotes: none;
+    }
+
+    blockquote:before,
+    blockquote:after,
+    q:before,
+    q:after {
+        content: '';
+        content: none;
+    }
+
+    table {
+        border-collapse: collapse;
+        border-spacing: 0;
+    }
+}
+
+
+body {
+    font-family: "Open Sans", sans-serif;
+    box-sizing: border-box;
+    background: #263a93;
+    transition: 0.6s linear;
+}
+
+.cartaoProduto {
+    width: 400px;
+    background: #ecedef;
+    padding: 40px;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    text-transform: uppercase;
+    align-content: center;
+    border-radius: 10px;
+}
+
+.cartaoProduto h1 {
+    font-size: 22px;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.cartaoProduto p {
+    font-size: 13px;
+    color: #bbb;
+    margin: 10px 0px 10px 0px;
+}
+
+.imagemProduto {
+    border-radius: 5%;
+    background-image: url(../img/tenisAzulEscuro.png);
+    width: 100%;
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    z-index: 999;
+}
+
+.coresProduto {
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.coresProduto span {
+    width: 14px;
+    height: 14px;
+    margin: 15px 10px 0px 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+}
+
+.azulEscuro {
+    background: #263a93;
+}
+
+.branco {
+    background: #ffffff;
+}
+
+.preto {
+    background: #000000;
+}
+
+.verdeEscuro {
+    background: #559a61;
+}
+
+.coresProduto .active:after {
+    content: "";
+    width: 22px;
+    height: 22px;
+    border: 2px solid #8888;
+    position: absolute;
+    border-radius: 50%;
+    box-sizing: border-box;
+    left: -4px;
+    top: -4px;
+}
+
+.infoProdutos {
+    display: flex;
+    align-items: center;
+}
+
+.precoProduto {
+    color: #497c82;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.produtoBotao {
+    margin-left: auto;
+    text-decoration: none;
+    border: 2px solid;
+    padding: 8px 24px;
+    border-radius: 20px;
+    transition: .4s linear;
+}
+
+.produtoBotao:hover{
+    transform: scale(1.1);
+}
